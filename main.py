@@ -12,17 +12,14 @@ from dotenv import load_dotenv
 load_dotenv()
 
 # -------- CONFIG --------
-ACCOUNT_SID = "AC60e82bee5ade9cc17096b5f551c6cc69"
-AUTH_TOKEN = "37ab8f958b7a518fb817355b6c8a91bf"
-FROM_NUMBER = "+13158590849"
-TO_NUMBER = "+918856917551"
+
 DEEPGRAM_API_KEY = os.getenv("DEEPGRAM_API_KEY")
 if not DEEPGRAM_API_KEY:
     raise RuntimeError("DEEPGRAM_API_KEY not found in environment variables.")
 
 # Public ngrok URL of this machine (fill in after you start ngrok)
-PUBLIC_WS_URL = "wss://abcd1234.ngrok-free.app"  # replace with your ngrok https->ws URL
-PUBLIC_HTTP_URL = "https://abcd1234.ngrok-free.app"  # same ngrok for HTTP
+PUBLIC_WS_URL = ""  # replace with your ngrok https->ws URL
+PUBLIC_HTTP_URL = ""  # same ngrok for HTTP
 
 # ---------------- Flask TwiML app ----------------
 flask_app = Flask(__name__)
